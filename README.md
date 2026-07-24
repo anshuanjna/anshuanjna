@@ -65,8 +65,6 @@ Integrating the GPT API for conversational recommendation logic around major exp
   - [LinkedIn](https://www.linkedin.com/in/anshu-anjna-08a651326)
 
 
-[![Anshu's GitHub stats](https://github-stats-extended.vercel.app/api?username=anshuanjna)](https://github.com/stats-organization/github-stats-extended)
-
 [![GitHub Streak](https://streak-stats.demolab.com/?user=anshuanjna)](https://git.io/streak-stats)
 
 
