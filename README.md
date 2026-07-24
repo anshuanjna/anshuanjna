@@ -19,13 +19,13 @@ I'm a Computer Science student focused on building AI-powered products end to en
 
 ## 🚀 Key Projects
 
-- TabSense: AI-Powered Chrome Extension
+- [TabSense](https://github.com/anshuanjna/TabSense): AI-Powered Chrome Extension
   - Automatically organizes tabs in a window into their respective color-coded grouping: Productive, Music, Food, News, etc. Also maintains a pop-up that shows how much time was spent on each tab and overall category.
   - Tech Stack: JavaScript, HTML, CSS, Gemini API
   - Problem it solves: tab overload and helps users see at a glance where their browsing time is going and keeps related tabs organized automatically
 
 
-- Safe Step: Walking Safety Web App
+- [Safe Step](https://github.com/prishababel/SafeStep): Walking Safety Web App
   - Full-stack React app that generates real-time pedestrian safety scores by combining Google Maps/Directions APIs with live Chicago crime data
 Sampled GPS coordinates every 200m along a route, pulled geospatially accurate incident data, and fed it to Gemini for severity/recency analysis
 Engineered structured prompts so Gemini reliably returns parseable JSON safety scores (1–100) with plain-English risk summaries
@@ -33,7 +33,7 @@ Engineered structured prompts so Gemini reliably returns parseable JSON safety s
   - Problem it solves: helps pedestrians choose safer walking routes using real crime data instead of guesswork.
 
 
-- CodeCollab Academic Advisor Chatbot — AI Career & Academic Recommender
+- [CodeCollab Academic Advisor Chatbot](https://github.com/rshake09/pathfinder-1-) — AI Career & Academic Recommender
   - Building an AI chatbot that delivers personalized academic and career recommendations based on user interests, GPA, and background
 Integrating the GPT API for conversational recommendation logic around major exploration, career guidance, and university matching. Built collaboratively using Agile and GitHub-based version control
   - Tech Stack: JS, Streamlit, FastAPI, GPT API
@@ -61,8 +61,8 @@ Integrating the GPT API for conversational recommendation logic around major exp
 
 
 ## Contact: 
-  - Email: anjna.anshu06@gmail.com or aanjna@umass.edu
-  - LinkedIn: www.linkedin.com/in/anshu-anjna-08a651326
+  - [anjna.anshu06@gmail.com](anjna.anshu06@gmail.com) or [aanjna@umass.edu](aanjna@umass.edu)
+  - [LinkedIn](https://www.linkedin.com/in/anshu-anjna-08a651326)
 
 
 [![Anshu's GitHub stats](https://github-stats-extended.vercel.app/api?username=anshuanjna)](https://github.com/stats-organization/github-stats-extended)
