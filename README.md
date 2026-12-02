@@ -4,12 +4,12 @@
 
 # Hi, I'm Anshu Anjna
 - 🎓 Honors CS student at UMass Amherst (Business Minor)
-- 🤖 Assistant Researcher at DARoS Lab (Dynamic and Autonomous Robotic Systems Lab)
 - 🌱 Break Through Tech ML Fellow
+- 🤖 Former Assistant Researcher at DARoS Lab (Dynamic and Autonomous Robotic Systems Lab)
 - 🔬 Former ERSP Fellow, UMass Amherst
 - 💻 Building toward a career as an AI/ML Software Engineer, with a research interest in applying ML to healthcare and sustainability
 
-I'm a Computer Science student focused on building AI-powered products end to end, from prompt engineering and backend integration to shipping usable interfaces. My recent work spans full-stack apps that use LLMs (Gemini, GPT) for real-world decision-making, alongside academic research in human-robot interaction. I'm aiming for AI/ML engineering roles in industry. 
+I'm a Computer Science student focused on building AI-powered products end to end, from prompt engineering and backend integration to shipping usable interfaces. My recent work spans full-stack apps that use LLMs (Gemini, GPT, Claude) for real-world decision-making, alongside academic research in human-robot interaction. I'm aiming for AI/ML engineering roles in industry. 
 
 ## 🛠️ Tech Stack
 - Languages: Python, Java, C++, JavaScript, TypeScript, SQL, HTML, CSS 
@@ -18,6 +18,8 @@ I'm a Computer Science student focused on building AI-powered products end to en
 
 
 ## 🚀 Key Projects
+
+- [TrialMax](http://github.com/Arnavvvkumar/TrialMax): Explores Eligibility Requirements of Clinical Trials 
 
 - [TabSense](https://github.com/anshuanjna/TabSense): AI-Powered Chrome Extension
   - Automatically organizes tabs in a window into their respective color-coded grouping: Productive, Music, Food, News, etc. Also maintains a pop-up that shows how much time was spent on each tab and overall category.
