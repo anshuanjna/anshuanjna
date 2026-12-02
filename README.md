@@ -21,7 +21,7 @@ I'm a Computer Science student focused on building AI-powered products end to en
 
 - [TrialMax](http://github.com/Arnavvvkumar/TrialMax): Explores Eligibility Requirements of Clinical Trials 
 
-- [TabSense](https://github.com/anshuanjna/TabSense): AI-Powered Chrome Extension
+- [TabSense](https://github.com/anshuanjna/TabSense): AI-Powered Chrome Extension (Best Use of Gemini (HackUMass XIII) (2025)
   - Automatically organizes tabs in a window into their respective color-coded grouping: Productive, Music, Food, News, etc. Also maintains a pop-up that shows how much time was spent on each tab and overall category.
   - Tech Stack: JavaScript, HTML, CSS, Gemini API
   - Problem it solves: tab overload and helps users see at a glance where their browsing time is going and keeps related tabs organized automatically
